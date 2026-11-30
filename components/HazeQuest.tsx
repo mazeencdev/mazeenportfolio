@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll, useTransform, type MotionValue } from "framer-motion";
-import { ArrowUpRight, Check, Moon, Sun, Sunrise, Sunset, Volume2, VolumeX } from "lucide-react";
+import { ArrowUpRight, Check, Moon, Sun, SunDim, SunHorizon, SpeakerHigh, SpeakerSlash } from "@phosphor-icons/react";
 import { HAZE } from "@/data/portfolio";
 
 const H = HAZE;
@@ -11,9 +11,9 @@ const SOFT = [0.16, 1, 0.3, 1] as const;
 
 type Sky = "dawn" | "day" | "dusk" | "night";
 const SKIES: { id: Sky; label: string; Icon: typeof Sun }[] = [
-  { id: "dawn", label: "Dawn", Icon: Sunrise },
+  { id: "dawn", label: "Dawn", Icon: SunHorizon },
   { id: "day", label: "Day", Icon: Sun },
-  { id: "dusk", label: "Dusk", Icon: Sunset },
+  { id: "dusk", label: "Dusk", Icon: SunDim },
   { id: "night", label: "Night", Icon: Moon },
 ];
 
@@ -118,7 +118,7 @@ function UpNext() {
           Snooze
         </button>
         <button type="button" onClick={complete} className={done ? "is-done" : undefined}>
-          {done ? <Check size={13} strokeWidth={2.5} /> : null} Mark as completed
+          {done ? <Check size={13} weight="bold" /> : null} Mark as completed
         </button>
       </div>
       <AnimatePresence>
@@ -244,7 +244,7 @@ function Film() {
           }}
           aria-label={muted ? "Turn sound on" : "Mute"}
         >
-          {muted ? <VolumeX size={15} /> : <Volume2 size={15} />}
+          {muted ? <SpeakerSlash size={15} /> : <SpeakerHigh size={15} />}
           <span>{muted ? "Sound off" : "Sound on"}</span>
         </button>
       </div>

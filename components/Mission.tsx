@@ -1,45 +1,67 @@
 "use client";
 
-import { useRef } from "react";
-import { motion, useScroll, useTransform, type MotionValue } from "framer-motion";
-import { MapPin } from "lucide-react";
+import { useEffect, useRef } from "react";
+import { GraduationCap, MapPin } from "@phosphor-icons/react";
 import { ABOUT, HERO, MISSION } from "@/data/portfolio";
 import Reveal from "./Reveal";
 
-function Word({ word, progress, range }: { word: string; progress: MotionValue<number>; range: [number, number] }) {
-  const opacity = useTransform(progress, range, [0.18, 1]);
-  const y = useTransform(progress, range, [6, 0]);
-  return (
-    <motion.span className="mission-word" style={{ opacity, y }}>
-      {word}{" "}
-    </motion.span>
-  );
-}
-
+/**
+ * Tagline reveal: every word starts muted and lights up, in reading order,
+ * once it crosses a trigger line 40% above the bottom of the viewport.
+ */
 export default function Mission() {
-  const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 85%", "end 45%"] });
+  const textRef = useRef<HTMLParagraphElement>(null);
   const words = MISSION.split(" ");
 
+  useEffect(() => {
+    const root = textRef.current;
+    if (!root) return;
+    const spans = Array.from(root.querySelectorAll<HTMLSpanElement>(".tagline-word"));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        // Words that cross together (one visual line) still light one after another.
+        const changed = entries
+          .map((entry) => ({ el: entry.target as HTMLSpanElement, lit: entry.isIntersecting || entry.boundingClientRect.top < 0 }))
+          .sort((a, b) => spans.indexOf(a.el) - spans.indexOf(b.el));
+        let step = 0;
+        changed.forEach(({ el, lit }) => {
+          if (lit === el.classList.contains("is-lit")) return;
+          el.style.transitionDelay = lit ? `${step++ * 45}ms` : "0ms";
+          el.classList.toggle("is-lit", lit);
+        });
+      },
+      { rootMargin: "0px 0px -40% 0px", threshold: 0 },
+    );
+    spans.forEach((span) => observer.observe(span));
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="mission page-width" aria-label="Mission">
-      <div className="mission-band" ref={ref}>
-        <span className="mission-kicker">My mission</span>
-        <p className="mission-text">
+    <section className="tagline page-width" aria-labelledby="mission-label">
+      <div className="tagline-band">
+        <p id="mission-label" className="eyebrow caption-3">
+          My mission
+        </p>
+        <p ref={textRef} className="tagline-text heading-2">
           {words.map((word, i) => (
-            <Word key={i} word={word} progress={scrollYProgress} range={[i / words.length, (i + 1) / words.length]} />
+            <span key={i} className="tagline-word">
+              {word}
+              {i < words.length - 1 ? " " : ""}
+            </span>
           ))}
         </p>
       </div>
       <div className="about-row">
         <Reveal>
-          <p>{HERO.bio2.charAt(0).toUpperCase() + HERO.bio2.slice(1)}</p>
+          <p className="body-3">{HERO.bio2}</p>
         </Reveal>
         <Reveal delay={0.1}>
-          <ul className="about-facts">
-            <li>{ABOUT.school}</li>
+          <ul className="about-facts caption-1">
             <li>
-              <MapPin size={14} /> {ABOUT.location}
+              <GraduationCap size={16} /> {ABOUT.school}
+            </li>
+            <li>
+              <MapPin size={16} /> {ABOUT.location}
             </li>
           </ul>
         </Reveal>

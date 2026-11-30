@@ -3,8 +3,7 @@ export const HERO = {
   name: "mazeen chawdhury",
   location: "new york city",
   role: "fullstack engineer",
-  bio: "hey, i'm mazeen — a fullstack web developer and designer who loves building applications that look clean.",
-  bio2: "when i'm not developing, i'm probably asleep, going out on trips throughout the city, or binge watching a show i love.",
+  bio2: "When I'm not developing, I'm probably asleep, going on trips around the city, or binge watching a show I love.",
   currentRole: "Cliniq",
 };
 
@@ -13,7 +12,7 @@ export const EXPERIENCE = [
     company: "Cliniq",
     url: "#",
     role: "Founder",
-    period: "August 2026 – present",
+    period: "August 2026 · Present",
     description: "Creating a new and improved system to help hospital staff deal with less paperwork and help more patients.",
     active: true,
   },
@@ -21,8 +20,8 @@ export const EXPERIENCE = [
     company: "Payly",
     url: "#",
     role: "Founder",
-    period: "August 2026 – present",
-    description: "Building a payment platform for small businesses: invoices, online receipts, and one-time, recurring and automatic payments in one place.",
+    period: "August 2026 · Present",
+    description: "Building a payment platform for small businesses: invoices, online receipts, and one time, recurring and automatic payments in one place.",
     active: true,
   },
 ];
@@ -44,7 +43,7 @@ export const PROJECTS: Project[] = [
     id: 1,
     slug: "city-world",
     title: "City World Dealer Suite",
-    label: "built for City World Ford, Hyundai & Toyota",
+    label: "Built for City World Ford, Hyundai and Toyota",
     description:
       "Tracks sales rep and dealership performance, and uses AI to tell dealers which cars to prioritize moving based on how long they've been on the lot.",
     tags: ["automotive", "analytics", "ai", "shipped"],
@@ -54,9 +53,9 @@ export const PROJECTS: Project[] = [
     id: 2,
     slug: "payly",
     title: "Payly",
-    label: "payments for small businesses",
+    label: "Payments for small businesses",
     description:
-      "Lets businesses generate invoices, send online receipts, and take one-time, recurring and automatic payments.",
+      "Lets businesses generate invoices, send online receipts, and take one time, recurring and automatic payments.",
     tags: ["fintech", "payments", "invoicing"],
     year: "2026",
   },
@@ -64,7 +63,7 @@ export const PROJECTS: Project[] = [
     id: 3,
     slug: "exam-solver",
     title: "Exam Solver",
-    label: "two models agree, or a third decides",
+    label: "Two models agree, or a third decides",
     description:
       "Students snap homework or exam questions, even at odd angles. ChatGPT and Gemini both answer; if they match, that's the answer, and if they don't, Claude makes the final call.",
     tags: ["edtech", "openai", "gemini", "claude"],
@@ -73,18 +72,18 @@ export const PROJECTS: Project[] = [
 ];
 
 export const TOOLS = [
-  "figma",
-  "framer",
-  "Next.JS",
+  "Figma",
+  "Framer",
+  "Next.js",
   "Prisma",
   "PostgreSQL",
   "Supabase",
   "Clerk",
-  "blender",
-  "notion",
-  "linear",
+  "Blender",
+  "Notion",
+  "Linear",
   "Python",
-  "tailwind css",
+  "Tailwind CSS",
 ];
 
 export const SOCIAL_LINKS = [
@@ -101,7 +100,7 @@ export const SKILL_GROUPS = [
 ];
 
 export const MISSION =
-  "I build software that removes friction from everyday life, from hospital paperwork to dealership lots and small-business payments, and I make sure it looks as good as it works.";
+  "I build software that removes friction from everyday life, from hospital paperwork to dealership lots and small business payments, and I make sure it looks as good as it works.";
 
 export const ABOUT = {
   school: "Computer Science student at Manhattan University",
@@ -127,9 +126,9 @@ export const MILEAGE = {
   platform: "macOS 14+",
   stickers: ["Swift", "SwiftUI", "Swift Charts", "made for me", "0 dependencies"],
   markers: [
-    { title: "Weekly spending money", body: "Income minus bills and savings, turned into one number with a per-day pace." },
-    { title: "Read-only bank sync", body: "SimpleFIN pulls transactions in and auto-categorizes them, learning from my corrections." },
-    { title: "Second-car planner", body: "Loan, insurance, gas and upkeep, with a live verdict on what I can comfortably afford." },
+    { title: "Weekly spending money", body: "Income minus bills and savings, turned into one number with a daily pace." },
+    { title: "Read only bank sync", body: "SimpleFIN pulls transactions in and sorts them into categories, learning from my corrections." },
+    { title: "Second car planner", body: "Loan, insurance, gas and upkeep, with a live verdict on what I can comfortably afford." },
     { title: "Always within reach", body: "A menu bar item and a desktop widget showing what's left this week." },
   ],
 };
@@ -139,7 +138,7 @@ export const SNAPNAMER = {
   title: "SnapNamer",
   tagline: "Every screenshot, named.",
   story:
-    "A tiny background app for macOS. Every screenshot I take is copied to my clipboard, read on-device with Apple's Vision framework, and filed with a name that says what it is.",
+    "A tiny background app for macOS. Every screenshot I take is copied to my clipboard, read on my Mac with Apple's Vision framework, and filed with a name that says what it is.",
   repo: "https://github.com/mazeencdev/snapnamer",
   video: "/snapnamer/demo.mp4",
   poster: "/snapnamer/poster.jpg",
@@ -154,7 +153,7 @@ export const SNAPNAMER = {
   ],
   features: [
     { title: "Instant clipboard", body: "Copied the moment you take it, ready to paste." },
-    { title: "On-device OCR", body: "Vision reads the text. Nothing leaves your Mac." },
+    { title: "OCR on your Mac", body: "Vision reads the text. Nothing leaves your Mac." },
     { title: "Names that say what it is", body: "Timestamp, the app you were in, and the biggest text." },
     { title: "Searchable index", body: "A running _index.md plus Spotlight comments." },
     { title: "Invisible", body: "A login agent. No Dock icon, no menu bar clutter." },
@@ -167,7 +166,7 @@ export const HAZE = {
   tagline: "Your calendar,",
   taglineSoft: "but calmer.",
   story:
-    "A native macOS calendar and to-do app with a soft, frosted-glass design. It syncs both ways with Apple Calendar and Reminders, so every account on my Mac just shows up.",
+    "A native macOS calendar and to-do app with a soft, frosted glass design. It syncs both ways with Apple Calendar and Reminders, so every account on my Mac just shows up.",
   repo: "https://github.com/mazeencdev/haze",
   video: "/haze/demo.mp4",
   poster: "/haze/poster.jpg",
@@ -182,10 +181,143 @@ export const HAZE = {
   typing: { text: "Coffee with Ana tomorrow 9am", when: "Tomorrow", time: "9:00 AM", title: "Coffee with Ana" },
   agenda: [
     { time: "08:00", title: "Four ways to see your time", body: "Week, Month, Agenda and Places views, with a live now line and a focus mode.", tone: "sky" },
-    { time: "09:30", title: "Two-way sync", body: "Built on EventKit, so iCloud, Google and Exchange calendars sync on their own.", tone: "peach" },
+    { time: "09:30", title: "Sync both ways", body: "Built on EventKit, so iCloud, Google and Exchange calendars sync on their own.", tone: "peach" },
     { time: "11:00", title: "Drag to reschedule", body: "Events snap to 15-minute steps, with trackpad haptics and undo.", tone: "lilac" },
     { time: "13:15", title: "Type it like you'd say it", body: "“Coffee with Ana tomorrow 9am” fills in the date and time for you.", tone: "sage" },
-    { time: "15:00", title: "Places that go somewhere", body: "Place search, map previews and one-click directions in Apple or Google Maps.", tone: "sky" },
+    { time: "15:00", title: "Places that go somewhere", body: "Place search, map previews and one click directions in Apple or Google Maps.", tone: "sky" },
     { time: "17:45", title: "A sky that lives", body: "The background drifts and shifts colour with the time of day.", tone: "peach" },
   ],
+};
+
+export type StowClip = {
+  id: string;
+  kind: "image" | "text" | "link" | "code" | "secret";
+  text: string;
+  source: string;
+  age: string;
+  /** Words this clip is "about", used by the meaning search demo. */
+  meaning?: string[];
+  transform?: { label: string; result: string; note: string };
+};
+
+export const STOW = {
+  slug: "stow",
+  title: "Stow",
+  repo: "https://github.com/mazeencdev/stow",
+  video: "/stow/demo.mp4",
+  poster: "/stow/poster.jpg",
+  platform: "macOS 14+",
+  tagline: "Everything you copy, one keystroke away.",
+  story:
+    "A fast, private clipboard manager I built for my Mac. It remembers the text, links, files and screenshots I copy, and ⌘⇧V brings any of them back without stealing focus from the app I'm typing in.",
+  clips: [
+    {
+      id: "pass",
+      kind: "image",
+      text: "BOARDING PASS · Lisbon (LIS) → San Francisco (SFO) · Flight TP 237",
+      source: "Preview · text read from the image",
+      age: "3m",
+      meaning: ["plane", "ticket", "flight", "travel", "trip", "airport", "boarding"],
+    },
+    {
+      id: "flight",
+      kind: "text",
+      text: "My flight to Lisbon departs at 7:15am from gate B22",
+      source: "Notes",
+      age: "27m",
+      meaning: ["plane", "ticket", "flight", "travel", "trip", "airport"],
+    },
+    {
+      id: "link",
+      kind: "link",
+      text: "https://blog.acme.dev/launch-week?utm_source=newsletter&utm_medium=email&id=42",
+      source: "Safari",
+      age: "1h",
+      meaning: ["article", "blog", "launch", "read"],
+      transform: { label: "Strip tracking", result: "https://blog.acme.dev/launch-week?id=42", note: "Removed 2 tracking parameters, kept id" },
+    },
+    {
+      id: "json",
+      kind: "code",
+      text: '{"app":"stow","clips":100000,"private":true}',
+      source: "Xcode",
+      age: "2h",
+      meaning: ["code", "config", "data"],
+      transform: {
+        label: "Pretty print JSON",
+        result: '{\n  "app": "stow",\n  "clips": 100000,\n  "private": true\n}',
+        note: "Formatted without reordering keys",
+      },
+    },
+    { id: "secret", kind: "secret", text: "sk_live_51Hx9QaLzT4vR8wP2mK", source: "Terminal", age: "now" },
+    {
+      id: "k8s",
+      kind: "text",
+      text: "The kubernetes cluster is back up",
+      source: "Slack",
+      age: "4h",
+      meaning: ["server", "deploy", "infrastructure", "outage"],
+    },
+    {
+      id: "dinner",
+      kind: "text",
+      text: "Dinner reservation for four at Nopa, Saturday 8pm",
+      source: "Messages",
+      age: "1d",
+      meaning: ["food", "restaurant", "dinner", "weekend", "plans", "eat"],
+    },
+    {
+      id: "parse",
+      kind: "code",
+      text: "const data = JSON.parse(response.body)",
+      source: "VS Code",
+      age: "2d",
+      meaning: ["code", "javascript", "data"],
+    },
+  ] as StowClip[],
+  tries: [
+    { query: "kbrnts", note: "typo tolerant" },
+    { query: "jso par", note: "prefix match" },
+    { query: "lisbon", note: "text inside a screenshot" },
+    { query: "plane ticket", note: "by meaning", semantic: true },
+  ],
+  features: [
+    {
+      keys: ["⌘", "⇧", "V"],
+      title: "A history you can actually use",
+      body: "A floating panel opens over whatever you're in. Your app keeps focus, and return pastes straight into it. Text, rich text, links, files and screenshots are all kept.",
+    },
+    {
+      keys: ["⇥"],
+      title: "Find anything",
+      body: "Fuzzy search as you type, the words inside screenshots through Apple's text recognition, and a Tab away, search by meaning. All of it on your Mac.",
+    },
+    {
+      keys: ["⌘", "K"],
+      title: "Clean it up before you paste",
+      body: "Strip tracking from links, pretty print or minify JSON, turn HTML into Markdown, or pull every URL and email out of a block of text.",
+    },
+    {
+      keys: ["⌘", "P"],
+      title: "Pins and quick paste",
+      body: "Pin the clips you reuse so they stay on top and never get trimmed. ⌘1 to ⌘9 pastes any of the first nine rows instantly.",
+    },
+  ],
+  queue: [
+    { field: "Name", value: "Ada Lovelace" },
+    { field: "Email", value: "ada@analytical.dev" },
+    { field: "Role", value: "Lead Engineer" },
+  ],
+  secrets: [
+    "API keys and tokens from AWS, Stripe, GitHub, OpenAI and more are caught automatically",
+    "Shown masked and left out of search",
+    "Copying one back asks for Touch ID",
+    "Erased after 60 seconds, encrypted in memory until then",
+  ],
+  stats: [
+    { value: "100,000", label: "clips searched in about 10 ms" },
+    { value: "0", label: "network connections, no accounts" },
+    { value: "60s", label: "before a copied secret is erased" },
+  ],
+  stack: ["Swift", "AppKit", "SQLite", "Vision", "runs on device"],
 };

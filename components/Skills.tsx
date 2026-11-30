@@ -2,11 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { animate, motion, useInView } from "framer-motion";
-import { CodeXml, Database, PenTool, Workflow } from "lucide-react";
+import { Code, Database, FlowArrow, PenNib } from "@phosphor-icons/react";
 import { EXPERIENCE, PROJECTS, SKILL_GROUPS, TOOLS } from "@/data/portfolio";
 import Reveal, { EASE } from "./Reveal";
 
-const ICONS = [CodeXml, Database, PenTool, Workflow];
+const ICONS = [Code, Database, PenNib, FlowArrow];
 
 function Counter({ to, label }: { to: number; label: string }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -25,10 +25,10 @@ function Counter({ to, label }: { to: number; label: string }) {
 
   return (
     <div className="stat">
-      <span ref={ref} className="stat-num">
+      <span ref={ref} className="stat-num heading-1">
         00
       </span>
-      <span className="stat-label">{label}</span>
+      <span className="stat-label caption-1">{label}</span>
     </div>
   );
 }
@@ -60,26 +60,26 @@ function SkillCard({ group, index }: { group: (typeof SKILL_GROUPS)[number]; ind
   return (
     <motion.div
       ref={ref}
-      className={`skill-card skill-${index}`}
-      initial={{ opacity: 0, y: 30 }}
+      className="skill-card"
+      initial={{ opacity: 0, y: 32 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.8, delay: index * 0.08, ease: EASE }}
     >
       <div className="skill-head">
         <span className="skill-icon">
-          <Icon size={18} />
+          <Icon size={20} />
         </span>
-        <span className="skill-count">{String(group.items.length).padStart(2, "0")}</span>
+        <span className="skill-count caption-4 mono">{String(group.items.length).padStart(2, "0")}</span>
       </div>
-      <h3>{group.title}</h3>
-      <p>{group.blurb}</p>
+      <h3 className="heading-5">{group.title}</h3>
+      <p className="body-6">{group.blurb}</p>
       <div className="skill-chips">
         {group.items.map((item, i) => (
           <motion.span
             key={item}
-            className={`skill-chip${lit === i ? " is-lit" : ""}`}
-            initial={{ opacity: 0, scale: 0.85 }}
+            className={`skill-chip body-5${lit === i ? " is-lit" : ""}`}
+            initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.25 + i * 0.06, ease: EASE }}
@@ -97,13 +97,13 @@ export default function Skills() {
     <section id="skills" className="section page-width">
       <div className="section-heading">
         <Reveal>
-          <p className="eyebrow">Skills</p>
-          <h2>
-            Full stack, <em>end to end.</em>
+          <p className="eyebrow caption-3">Skills</p>
+          <h2 className="heading-2">
+            Full stack, <em>end to end</em>
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
-          <p className="section-note">I design it, build the front end, wire up the data and ship it. Here is what I reach for.</p>
+          <p className="section-note body-6">I design it, build the front end, wire up the data and ship it. Here is what I reach for.</p>
         </Reveal>
       </div>
 

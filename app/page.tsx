@@ -9,10 +9,9 @@ import Contact from "@/components/Contact";
 export default function Home() {
   return (
     <>
-      <div className="ambient" aria-hidden="true" />
       <Hero />
-      <Mission />
       <Work />
+      <Mission />
       <SideQuests />
       <Skills />
       <Experience />

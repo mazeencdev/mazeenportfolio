@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, animate, motion, useInView, useMotionValue, useMotionValueEvent, useTransform } from "framer-motion";
-import { ArrowUpRight, Check, Folder, Volume2, VolumeX } from "lucide-react";
+import { ArrowUpRight, Check, Folder, SpeakerHigh, SpeakerSlash } from "@phosphor-icons/react";
 import { SNAPNAMER } from "@/data/portfolio";
 import { EASE } from "./Reveal";
 
@@ -71,7 +71,7 @@ function MarqueeTitle() {
       <h3 className="snap-title">
         <a href={Q.repo} target="_blank" rel="noreferrer">
           Snap<span>Namer</span>
-          <ArrowUpRight className="snap-title-arrow" size={34} strokeWidth={2.2} />
+          <ArrowUpRight className="snap-title-arrow" size={34} weight="bold" />
         </a>
       </h3>
       <motion.div
@@ -114,7 +114,7 @@ function MarqueeTitle() {
           >
             <span className="snap-thumb-img">SnapNamer</span>
             <span className="snap-thumb-meta">
-              <Check size={11} strokeWidth={3} /> copied · named · filed
+              <Check size={11} weight="bold" /> copied · named · filed
             </span>
           </motion.div>
         )}
@@ -206,7 +206,7 @@ function Polaroid() {
           }}
           aria-label={muted ? "Turn sound on" : "Mute"}
         >
-          {muted ? <VolumeX size={15} /> : <Volume2 size={15} />}
+          {muted ? <SpeakerSlash size={15} /> : <SpeakerHigh size={15} />}
         </button>
       </div>
       <figcaption>snapnamer-demo.mp4 ✦ nov &apos;26</figcaption>
@@ -345,7 +345,7 @@ function RenameMachine() {
               exit={{ opacity: 0, y: -8 }}
               transition={{ type: "spring", stiffness: 400, damping: 24 }}
             >
-              <Check size={13} strokeWidth={3} /> Copied to clipboard
+              <Check size={13} weight="bold" /> Copied to clipboard
             </motion.span>
           )}
         </AnimatePresence>

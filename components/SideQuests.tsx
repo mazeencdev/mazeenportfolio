@@ -2,10 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValueEvent, useScroll, useSpring, useTransform, type MotionValue } from "framer-motion";
-import { ArrowUpRight, Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { ArrowUpRight, Pause, Play, SpeakerHigh, SpeakerSlash } from "@phosphor-icons/react";
 import { MILEAGE } from "@/data/portfolio";
 import SnapQuest from "./SnapQuest";
 import HazeQuest from "./HazeQuest";
+import StowQuest from "./StowQuest";
 import { EASE } from "./Reveal";
 
 type Quest = typeof MILEAGE;
@@ -148,7 +149,7 @@ function DemoWindow({ quest, constraints }: { quest: Quest; constraints: React.R
               }}
               aria-label={muted ? "Turn sound on" : "Mute"}
             >
-              {muted ? <VolumeX size={14} /> : <Volume2 size={14} />}
+              {muted ? <SpeakerSlash size={14} /> : <SpeakerHigh size={14} />}
             </button>
           </span>
         </div>
@@ -330,6 +331,7 @@ export default function SideQuests() {
       <QuestBlock quest={MILEAGE} index={0} />
       <SnapQuest index={1} />
       <HazeQuest index={2} />
+      <StowQuest index={3} />
     </section>
   );
 }

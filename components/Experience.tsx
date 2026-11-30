@@ -14,13 +14,13 @@ export default function Experience() {
     <section id="experience" className="section page-width">
       <div className="section-heading">
         <Reveal>
-          <p className="eyebrow">Experience</p>
-          <h2>
-            Where I&apos;m <em>building now.</em>
+          <p className="eyebrow caption-3">Experience</p>
+          <h2 className="heading-2">
+            Where I&apos;m <em>building now</em>
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
-          <p className="section-note">Two companies, both founded in 2026: one for hospitals, one for small-business payments.</p>
+          <p className="section-note body-6">Two companies, both founded in 2026: one for hospitals, one for small business payments.</p>
         </Reveal>
       </div>
 
@@ -32,20 +32,20 @@ export default function Experience() {
           <motion.article
             key={item.company}
             className="timeline-item"
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 32 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.8, delay: i * 0.1, ease: EASE }}
           >
             <span className={`timeline-dot${item.active ? " is-active" : ""}`} aria-hidden="true" />
             <div className="timeline-card">
               <div className="timeline-top">
-                <h3>
-                  {item.role} <span>@ {item.company}</span>
+                <h3 className="heading-6">
+                  {item.role} <span>at {item.company}</span>
                 </h3>
-                <span className="timeline-period">{item.period}</span>
+                <span className="timeline-period caption-4 mono">{item.period}</span>
               </div>
-              <p>{item.description}</p>
+              <p className="body-6">{item.description}</p>
             </div>
           </motion.article>
         ))}

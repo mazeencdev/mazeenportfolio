@@ -17,9 +17,19 @@ const serif = localFont({
 });
 const hand = localFont({ src: "./fonts/Caveat-Variable.woff2", weight: "400 700", variable: "--font-hand", display: "swap" });
 
+const description =
+  "Mazeen Chawdhury is a full stack engineer and designer in New York City who has shipped software for car dealerships, small businesses and students.";
+
 export const metadata: Metadata = {
-  title: "Mazeen Chawdhury — Full-stack engineer",
-  description: "Portfolio of Mazeen Chawdhury, a full-stack engineer and designer in New York City.",
+  title: "Mazeen Chawdhury · Full stack engineer",
+  description,
+  openGraph: {
+    title: "Mazeen Chawdhury · Full stack engineer",
+    description,
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: { card: "summary_large_image", title: "Mazeen Chawdhury · Full stack engineer", description },
 };
 
 export default function RootLayout({
@@ -30,8 +40,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable} ${hand.variable} ${serif.variable}`}>
       <body>
+        <a className="skip-link button-sm" href="#main">
+          Skip to content
+        </a>
         <Navbar />
-        <main>{children}</main>
+        <main id="main">{children}</main>
       </body>
     </html>
   );
