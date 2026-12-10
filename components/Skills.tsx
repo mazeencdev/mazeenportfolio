@@ -108,7 +108,7 @@ export default function Skills() {
       </div>
 
       <Reveal className="stats-row">
-        <Counter to={PROJECTS.length} label="Products shipped" />
+        <Counter to={PROJECTS.length + 1} label="Products shipped" />
         <Counter to={EXPERIENCE.length} label="Current roles" />
         <Counter to={TOOLS.length} label="Tools in rotation" />
       </Reveal>

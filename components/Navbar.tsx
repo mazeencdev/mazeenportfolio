@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { EASE } from "./Reveal";
 
 const LINKS = [
+  { label: "Client work", id: "client-work" },
   { label: "Work", id: "work" },
   { label: "Side quests", id: "side-quests" },
   { label: "Skills", id: "skills" },

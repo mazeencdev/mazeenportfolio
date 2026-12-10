@@ -106,7 +106,7 @@ export default function Work() {
         </Reveal>
         <Reveal delay={0.1}>
           <p className="section-note body-6">
-            Real tools for dealerships, small businesses and students, built end to end, from the database to the last hover state.
+            Products for small businesses and students, built end to end, from the database to the last hover state.
           </p>
         </Reveal>
       </div>

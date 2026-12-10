@@ -40,16 +40,6 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    id: 1,
-    slug: "city-world",
-    title: "City World Dealer Suite",
-    label: "Built for City World Ford, Hyundai and Toyota",
-    description:
-      "Tracks sales rep and dealership performance, and uses AI to tell dealers which cars to prioritize moving based on how long they've been on the lot.",
-    tags: ["automotive", "analytics", "ai", "shipped"],
-    year: "2026",
-  },
-  {
     id: 2,
     slug: "payly",
     title: "Payly",
@@ -320,4 +310,65 @@ export const STOW = {
     { value: "60s", label: "before a copied secret is erased" },
   ],
   stack: ["Swift", "AppKit", "SQLite", "Vision", "runs on device"],
+};
+
+export const CITY_WORLD = {
+  title: "City World Inspections",
+  tagline: "Every inspection report, one search away.",
+  summary:
+    "The vehicle inspection library I built for City World. Staff upload state inspection reports, the app files them by car, and anyone on the team can pull one up in seconds. It is in daily use at City World Ford, Toyota and Hyundai.",
+  stores: ["Ford", "Toyota", "Hyundai"],
+  video: "/city-world/inspections.mp4",
+  poster: "/city-world/poster.jpg",
+  duration: 31.6,
+  chapters: [
+    {
+      start: 3.6,
+      label: "Batch upload",
+      title: "Drop in a stack of scans, get every car filed",
+      body: "AI reads the VIN on each page and pulls the stock number from the vAuto export, so a pile of paper becomes searchable records without anyone typing.",
+    },
+    {
+      start: 10.2,
+      label: "Search",
+      title: "Find any inspection in seconds",
+      body: "Search by stock number, VIN, make or model, or scan a VIN with a phone camera right on the lot.",
+    },
+    {
+      start: 16.2,
+      label: "Sold tracking",
+      title: "Sold cars archive themselves",
+      body: "Every morning it checks cityworldford.com by stock number and moves delisted cars into a 30 day sold archive.",
+    },
+    {
+      start: 21.8,
+      label: "New inspections",
+      title: "Always the latest report",
+      body: "Upload a newer inspection and it replaces the old one. The latest date wins, and notes and share links carry over.",
+    },
+  ],
+  benefits: [
+    {
+      who: "Sales desk",
+      title: "Answers while the customer waits",
+      body: "When a buyer asks for a car's inspection, the desk pulls it up by stock number or VIN in seconds.",
+    },
+    {
+      who: "On the lot",
+      title: "Paper stops piling up",
+      body: "Reports are scanned in batches and filed automatically, so nobody sorts or retypes them by hand.",
+    },
+    {
+      who: "Managers",
+      title: "Records that match the website",
+      body: "Sold cars leave the active list on their own, so what is on file matches what is listed for sale.",
+    },
+    {
+      who: "Everyone",
+      title: "One version of every report",
+      body: "A newer inspection replaces the old one automatically, so nobody hands out an outdated report.",
+    },
+  ],
+  report: { vin: "1FMUK8DH3TGA20944", stock: "26F1560", car: "2026 Ford Explorer", date: "Nov 4, 2026" },
+  stack: ["Next.js", "Supabase", "Prisma", "OpenAI"],
 };
